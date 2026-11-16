@@ -1,0 +1,237 @@
+{
+  "identity": {
+    "philosophy": "Freedom × Void. Freedom: ide boleh berani, eksperimental, dan terasa dibuat oleh manusia, bukan template. Void: ruang kosong adalah napas desain. Setiap frame hanya punya satu fokus, sisanya dibiarkan tenang supaya pesan utamanya terdengar. Kami bebas bereksperimen di ide, disiplin di komposisi.",
+    "colors": [
+      { "name": "Deep Navy", "hex": "#0D1B3D", "role": "Latar gelap, dasar identitas", "share": "60%" },
+      { "name": "Off White", "hex": "#F7F8FB", "role": "Latar terang, ruang kosong", "share": "60% (versi terang)" },
+      { "name": "Royal Blue", "hex": "#1E3A8A", "role": "Aksen utama, tombol, judul", "share": "30%" },
+      { "name": "Sky Blue", "hex": "#6FA8DC", "role": "Sorotan, garis, ikon", "share": "10%" },
+      { "name": "Charcoal", "hex": "#1A1A1A", "role": "Teks di latar terang", "share": "teks" }
+    ],
+    "fonts": [
+      { "role": "Judul & angka", "family": "Space Grotesk", "weight": "600–700", "rule": "Letter-spacing -2%, maksimal 2 baris untuk hook" },
+      { "role": "Isi & UI", "family": "Inter", "weight": "400–600", "rule": "Line-height 1.4–1.6, jangan di bawah 22 px di kanvas 1080" }
+    ],
+    "logo": {
+      "clearspace": "Minimal setinggi huruf \"S\" pada logo di semua sisi. Tidak ada elemen lain di area ini.",
+      "min_size": "Digital: tinggi minimal 24 px (lebar kanvas 1080 px ≈ 6% lebar). Cetak: lebar minimal 15 mm.",
+      "versions": [
+        "Logo penuh warna di latar Off White",
+        "Logo putih di latar Deep Navy atau foto gelap",
+        "Logo Deep Navy satu warna untuk cetak hemat",
+        "Logogram saja untuk avatar, watermark, dan ruang sempit"
+      ],
+      "dont": [
+        "Diregangkan, dipadatkan, atau diputar",
+        "Diberi bayangan, glow, outline, atau gradien",
+        "Diganti warnanya di luar palet",
+        "Ditaruh di atas foto ramai tanpa lapisan gelap/terang di belakangnya",
+        "Disusun ulang atau diganti fontnya"
+      ]
+    }
+  },
+  "design": {
+    "grid": [
+      { "format": "Feed 4:5 (utama)", "size": "1080 × 1350", "margin": "64 px", "cols": "6 kolom, gutter 24", "note": "Grid profil Instagram memotong tampilan ke 3:4: jangan taruh teks/kepala di 40 px tepi kiri-kanan" },
+      { "format": "Feed 1:1", "size": "1080 × 1080", "margin": "64 px", "cols": "6 kolom, gutter 24", "note": "Untuk katalog dan produk tunggal" },
+      { "format": "Carousel", "size": "1080 × 1350", "margin": "64 px", "cols": "6 kolom", "note": "Margin, posisi judul, dan nomor halaman sama di semua slide" },
+      { "format": "Story / Reels / TikTok", "size": "1080 × 1920", "margin": "lihat safe zone", "cols": "4 kolom, gutter 32", "note": "Teks penting di tengah 60% tinggi layar" }
+    ],
+    "safe_zones": [
+      { "platform": "Instagram Reels", "size": "1080 × 1920", "top": "14%", "bottom": "35%", "left": "6%", "right": "12%", "note": "Bawah tertutup caption & nama akun, kanan tertutup tombol like/komentar" },
+      { "platform": "Instagram Story", "size": "1080 × 1920", "top": "14%", "bottom": "20%", "left": "6%", "right": "6%", "note": "Atas tertutup bar progres & nama akun, bawah kolom balas" },
+      { "platform": "TikTok", "size": "1080 × 1920", "top": "8%", "bottom": "25%", "left": "6%", "right": "13%", "note": "Bawah tertutup caption & musik, kanan tombol aksi" },
+      { "platform": "Cover Reels di grid profil", "size": "1080 × 1920", "top": "15%", "bottom": "15%", "left": "0%", "right": "0%", "note": "Grid hanya menampilkan area tengah 3:4 (1080 × 1440)" },
+      { "platform": "Feed 4:5", "size": "1080 × 1350", "top": "5%", "bottom": "5%", "left": "4%", "right": "4%", "note": "Sisakan ruang untuk crop 3:4 di grid profil" }
+    ],
+    "whitespace": "Minimal 30–40% bidang dibiarkan kosong (latar polos, langit, dinding, atau warna datar). Maksimal 3 elemen utama per frame: visual, judul, logo. Teks maksimal 12 kata per slide. Pengecualian lini Retail & Grosir untuk promo harga: boleh lebih padat, tetapi tetap 1 judul besar, 1 visual utama, dan margin seragam.",
+    "type_scale": [
+      { "level": "H1 · hook", "size": "72–96 px", "weight": "700", "use": "Satu kalimat pemancing, maks 2 baris" },
+      { "level": "H2 · subjudul", "size": "40–48 px", "weight": "600", "use": "Penjelas hook, nama produk" },
+      { "level": "Body", "size": "28–32 px", "weight": "400–500", "use": "Poin isi, maks 3 poin per slide" },
+      { "level": "Kecil", "size": "22–24 px", "weight": "500", "use": "Kontak, sumber, nomor slide, syarat" }
+    ],
+    "compositions": [
+      { "name": "Satu objek, satu panggung", "when": "Produk beauty, F&B, packaging", "how": "Produk di sepertiga tengah, latar warna datar/gradasi lembut dari palet brand, bayangan nyata, teks kecil di ruang kosong" },
+      { "name": "Teks di balik subjek", "when": "Edukasi, talking head, profil tim", "how": "Judul besar di belakang kepala/badan subjek (masking), subjek tetap terbaca, logo di pojok aman" },
+      { "name": "Editorial majalah", "when": "Wedding, decor, brand premium", "how": "Foto tidak simetris, banyak ruang kosong, serif kecil untuk keterangan, grid tetap" },
+      { "name": "Scrapbook beranotasi", "when": "Proses, palet, behind the scenes, rekrutmen", "how": "Foto/sketsa ditempel, catatan tangan & garis penunjuk ke detail; maks 4 anotasi" },
+      { "name": "Promo hierarki jelas", "when": "Retail & grosir", "how": "Urutan baca: judul promo → visual produk → periode → CTA bar di bawah; warna promo dari palet klien" }
+    ],
+    "identity_rule": "Setiap desain wajib membawa identitas brand klien: logo (pojok atas atau bawah, di dalam safe zone, lebar 6–10% kanvas). Untuk materi promosi, lowongan, atau acara tambahkan strip kontak kecil di bawah: WhatsApp, email, atau akun sosmed lain, maksimal 3 item dengan ikon seragam. Warna dan font mengikuti brand kit klien, bukan palet Suspend-cy.",
+    "do": [
+      "Satu pesan utama per desain; mata harus tahu harus melihat ke mana dalam 1 detik",
+      "Margin sama di keempat sisi dan sama di semua slide carousel",
+      "Pakai foto asli klien (produk, tempat, tim) sebelum stok foto",
+      "Kontras teks minimal 4.5:1; tambahkan lapisan gelap/terang tipis di atas foto ramai",
+      "Ukuran elemen berjenjang: satu besar, satu sedang, sisanya kecil",
+      "Template seri (warna, posisi judul, logo) konsisten supaya feed terlihat satu keluarga"
+    ],
+    "dont": [
+      "Teks di area safe zone yang tertutup UI aplikasi",
+      "Lebih dari 2 font atau lebih dari 3 ukuran teks dalam satu frame",
+      "Elemen jomplang: semua berat di satu sisi tanpa penyeimbang",
+      "Efek berlebihan: glow, bevel, bayangan tebal, gradien pelangi",
+      "Visual AI yang terlihat AI (tangan aneh, teks rusak, kulit plastik) tanpa koreksi",
+      "Menempel logo terlalu kecil atau di atas area ramai"
+    ]
+  },
+  "video": {
+    "hook": {
+      "seconds": "3–5 detik pertama",
+      "rules": [
+        "Frame pertama sudah bergerak dan sudah ada subjek; tidak ada intro logo di awal",
+        "Hook visual + hook teks muncul bersamaan dalam 0,5 detik pertama",
+        "Teks hook maksimal 7 kata, di tengah safe zone",
+        "Hook harus dibayar di isi video; jangan menjanjikan yang tidak ada",
+        "Sesuaikan dengan brand image klien: brand premium memakai hook visual tenang, brand promo boleh lebih ramai"
+      ],
+      "patterns": [
+        { "name": "Masalah yang relate", "example": "\"Namanya juga tembok, ya wajar kalau kotor.\" lalu solusi produk", "fit": "Retail, jasa, produk rumah tangga" },
+        { "name": "Pertanyaan penasaran", "example": "\"Pernah kepikiran nggak, apa yang ada di balik produk ini?\"", "fit": "Brand manufaktur, behind the scenes" },
+        { "name": "Sketsa jadi nyata", "example": "Gambar tangan berubah jadi produk/ruangan asli", "fit": "F&B, decor, interior, packaging" },
+        { "name": "Interupsi pola", "example": "Teks \"Stop!\" + potongan cepat 3–4 visual terbaik", "fit": "Decor, beauty, katalog" },
+        { "name": "Tantangan waktu", "example": "\"10 detik jelasin kenapa harus pilih prodi ini\"", "fit": "Pendidikan, rekrutmen, komunitas" },
+        { "name": "POV", "example": "\"POV: papan Pinterest kamu jadi nyata\"", "fit": "Decor, wedding, lifestyle" },
+        { "name": "Angka konkret", "example": "\"1 cup 15 ribu, sehari laku 85 cup\"", "fit": "Kemitraan, grosir (angka wajib dari klien)" }
+      ]
+    },
+    "duration": [
+      { "type": "Reels/TikTok umum", "ideal": "15–45 detik", "max": "1:10" },
+      { "type": "Pendidikan, dokumenter, profil", "ideal": "45–75 detik", "max": "1:30" },
+      { "type": "Story", "ideal": "5–15 detik per kartu", "max": "60 detik" },
+      { "type": "Iklan berbayar", "ideal": "6–20 detik", "max": "30 detik" }
+    ],
+    "pacing": [
+      { "energy": "Tinggi", "shot": "0,4–1 detik", "use": "Montase produk beauty/F&B, hook, teaser (referensi: 0,4–0,5 dtk/shot)" },
+      { "energy": "Sedang", "shot": "1,5–3 detik", "use": "Talking head + b-roll, retail, behind the scenes (referensi: 2–3 dtk)" },
+      { "energy": "Tenang", "shot": "4–8 detik", "use": "Dokumenter, wawancara, wedding (referensi: 5–11 dtk)" },
+      { "energy": "Aturan", "shot": "maks 6 detik tanpa perubahan visual", "use": "Kecuali dokumenter: ganti framing, zoom pelan, b-roll, atau teks" }
+    ],
+    "captions": [
+      "Caption otomatis selalu diperiksa manual: ejaan, nama produk, angka",
+      "2–4 kata per baris, maksimal 2 baris, muncul per frasa mengikuti ucapan",
+      "Satu kata kunci per kalimat diberi warna aksen brand atau dipertebal",
+      "Posisi di sekitar 60–70% tinggi layar, di atas safe zone bawah",
+      "Font sans tebal dari brand kit; bayangan tipis, bukan outline tebal",
+      "Konten tanpa suara (product only) tetap pakai teks penjelas singkat"
+    ],
+    "motion": [
+      "Easing selalu ease-out atau ease-in-out; tidak ada gerak linear kaku",
+      "Animasi masuk 8–12 frame (0,3–0,5 dtk), keluar lebih cepat dari masuk",
+      "Teks kinetik per kata/frasa jatuh tepat di ketukan musik atau suku kata",
+      "Maksimal 2 gaya animasi teks dalam satu video",
+      "Elemen grafis (stiker, garis, ikon) mengikuti palet brand dan bergerak halus, tidak memantul berlebihan"
+    ],
+    "transitions": [
+      "Match cut (bentuk/gerak sama) dan potong lurus sebagai dasar",
+      "Whip/swipe searah gerakan kamera, maksimal 1 arah dalam satu part",
+      "Mask reveal: tangan, objek, atau kertas foto membuka adegan berikutnya",
+      "Zoom-through pelan untuk pindah part di dokumenter",
+      "Hindari preset transisi bawaan aplikasi (kubus 3D, star wipe, glitch berlebihan)"
+    ],
+    "grading": [
+      { "preset": "Natural Clean (default)", "use": "Semua brand sebelum ada preset khusus", "settings": "Kontras +5, saturasi 0 s/d +5, putih tetap netral, kulit natural" },
+      { "preset": "Warm Lifestyle", "use": "F&B, kafe, kuliner", "settings": "Suhu +5 s/d +10, kontras +8, saturasi +5, highlight lembut" },
+      { "preset": "Soft Pastel", "use": "Beauty, skincare, fashion wanita", "settings": "Kontras -5, highlight naik sedikit, saturasi -5, sedikit tint pink/biru dari palet brand" },
+      { "preset": "Moody Editorial", "use": "Brand premium, wedding malam", "settings": "Shadow dalam, kontras +10, saturasi -10, kulit tetap hangat" },
+      { "preset": "Bright Retail", "use": "Retail, grosir, toko", "settings": "Eksposur terang, kontras +5, saturasi +5 s/d +10, warna produk akurat" },
+      { "preset": "Documentary Neutral", "use": "Pendidikan, profesional, wawancara", "settings": "Kontras 0 s/d +5, saturasi -5, sedikit hangat di kulit" },
+      { "preset": "Tema Decor", "use": "Lini Decor & event", "settings": "Mengikuti palet dekor acara (mis. emerald + blush); tetap jaga kulit dan putih netral" }
+    ],
+    "grading_rules": [
+      "Satu preset per brand, disimpan di brand kit klien dan dipakai di semua video",
+      "Saturasi tidak lebih dari +15; jangan sampai produk berbeda warna dengan aslinya",
+      "Warna kulit dicek dengan vectorscope (garis skin tone)",
+      "Putih tetap putih, hitam tidak pecah; bandingkan berdampingan dengan video sebelumnya di feed"
+    ],
+    "closing": {
+      "duration": "1,5–2,5 detik di akhir video",
+      "rules": [
+        "Setiap video ditutup motion logo brand klien yang sama setiap kali",
+        "Bila klien belum punya, buatkan satu template closing: logo masuk dengan scale 96→100% + fade atau mask reveal, latar warna brand",
+        "Opsional di bawah logo: handle akun atau CTA singkat (maks 4 kata)",
+        "Audio closing ringan (whoosh lembut atau akhir musik), tidak mengagetkan"
+      ]
+    },
+    "audio": [
+      "Musik di bawah suara (sekitar -18 s/d -12 dB saat ada narasi)",
+      "Hanya musik berlisensi atau audio tren dari pustaka platform",
+      "Potong di ketukan musik bila memungkinkan"
+    ]
+  },
+  "copy": {
+    "voice": "Natural dan humanis, seperti ngobrol dengan teman yang paham bidangnya. Kalimat pendek, kata sehari-hari, detail nyata. Sapaan mengikuti brand klien (kamu, Kak, atau Anda) dan konsisten.",
+    "principles": [
+      "Mulai dari sudut pandang pelanggan, bukan dari brand",
+      "Spesifik: angka, nama tempat, bahan, waktu, nama orang (dengan izin)",
+      "Satu ide per postingan, satu ajakan (CTA) per caption",
+      "Tulis seperti diucapkan; baca keras-keras sebelum kirim",
+      "Klaim harus bisa dibuktikan; angka dan testimoni berasal dari klien"
+    ],
+    "avoid_words": [
+      "Di era digital ini / di era modern ini",
+      "Dalam dunia yang serba cepat",
+      "Tak hanya itu, …",
+      "Mari kita simak / Yuk simak selengkapnya",
+      "Solusi terbaik / nomor satu (tanpa bukti)",
+      "Tingkatkan … ke level berikutnya",
+      "Rahasia … yang jarang diketahui",
+      "Game changer, elevate, unlock",
+      "Sangat penting untuk diketahui",
+      "Kesimpulannya / Pada akhirnya"
+    ],
+    "avoid_patterns": [
+      "Pola \"Bukan hanya X, tapi juga Y\" berulang",
+      "Tiga kata sifat berderet (\"lembut, ringan, dan menyegarkan\") di setiap kalimat",
+      "Pertanyaan retoris beruntun di awal caption",
+      "Emoji di setiap baris atau di awal setiap poin",
+      "Tanda pisah (—) berlebihan",
+      "Paragraf pembuka yang mengulang judul",
+      "Lebih dari 5 hashtag"
+    ],
+    "good_patterns": [
+      { "name": "Relate dulu, solusi kemudian", "example": "Dinding kotor itu wajar. Yang nggak wajar, warnanya ikut pudar waktu dibersihkan." },
+      { "name": "Detail sebagai bukti", "example": "Kayunya dikeringkan sampai kadar air 8–12% sebelum dipotong, biar nggak melengkung setahun kemudian." },
+      { "name": "Percakapan", "example": "\"Kalau cuma buat sampel, beli eceran dulu boleh?\" Boleh banget." },
+      { "name": "Cerita satu orang", "example": "Day 1 Gen-Z masuk kerja di Damai Auri: yang pertama dicari ternyata pantry." }
+    ],
+    "caption_structure": [
+      "Baris 1 · hook maksimal 12 kata (terlihat sebelum \"selengkapnya\")",
+      "Baris 2–4 · isi: cerita, manfaat, atau langkah",
+      "Baris terakhir · satu CTA jelas (simpan, kirim ke teman, chat admin)",
+      "3–5 hashtag relevan, lokasi bila bisnis lokal"
+    ]
+  },
+  "checklist": {
+    "general": [
+      "Sesuai brief dan pilar konten bulan ini",
+      "Logo klien ada, tidak terlalu kecil, di dalam safe zone",
+      "Warna & font sesuai brand kit klien",
+      "Nama brand, harga, tanggal, dan kontak dicek dua kali",
+      "Tidak ada aset tanpa lisensi (musik, foto, font)"
+    ],
+    "design": [
+      "Satu fokus utama terbaca dalam 1 detik",
+      "Ruang kosong minimal 30%, margin seragam",
+      "Teks di luar area tertutup UI (cek dengan overlay safe zone)",
+      "Kontras teks cukup; dilihat di layar HP dengan kecerahan rendah",
+      "Ekspor ukuran benar (1080 × 1350 / 1080 × 1920), tidak pecah"
+    ],
+    "video": [
+      "Hook visual + teks muncul dalam 0,5 detik pertama",
+      "Durasi ≤ 1:10 (≤ 1:30 untuk pendidikan/dokumenter)",
+      "Tidak ada shot diam > 6 detik tanpa perubahan visual (kecuali dokumenter)",
+      "Caption diperiksa manual, kata kunci di-highlight",
+      "Grading memakai preset brand, kulit natural",
+      "Closing logo motion 1,5–2,5 detik",
+      "Audio seimbang, tidak ada suara pecah"
+    ],
+    "copy": [
+      "Tidak ada kata/pola di daftar hindari",
+      "Dibaca keras-keras terdengar seperti orang bicara",
+      "Satu CTA, 3–5 hashtag",
+      "Ejaan dan sapaan konsisten dengan brand"
+    ]
+  }
+}

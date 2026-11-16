@@ -1,0 +1,36 @@
+name: Supabase · terapkan migrasi
+# Jalankan manual: Actions → "Supabase · terapkan migrasi" → Run workflow.
+# 1) mode "check" dulu: laporan isi database + simulasi, tidak mengubah apa pun.
+# 2) mode "apply": terapkan supabase/migrations yang belum ada + seed awal (sekali).
+# Secret wajib (Settings → Secrets and variables → Actions): SUPABASE_DB_URL
+#   = Supabase → Connect → "Session pooler" URI (IPv4), password database sudah diisi.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = laporan saja · apply = terapkan"
+        type: choice
+        options: [check, apply]
+        default: check
+      confirm_reset:
+        description: 'Hanya bila skema lama prototipe terdeteksi: ketik HAPUS SKEMA LAMA (data skema lama ikut terhapus)'
+        required: false
+        default: ""
+concurrency: { group: supabase-migrate, cancel-in-progress: false }
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with: { version: latest }
+      - name: Pasang psql
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client
+      - name: Migrasi (${{ inputs.mode }})
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          CONFIRM_RESET: ${{ inputs.confirm_reset }}
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then echo "::error::Secret SUPABASE_DB_URL belum diisi"; exit 1; fi
+          bash scripts/supabase-migrate.sh "${{ inputs.mode }}"

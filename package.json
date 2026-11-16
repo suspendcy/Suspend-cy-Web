@@ -1,0 +1,38 @@
+{
+  "name": "suspendcy-studio-ops",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Suspend-cy Studio Ops — aplikasi agensi (Next.js + Supabase). Tahap 1: fondasi.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:push": "supabase db push",
+    "db:seed": "psql \"$SUPABASE_DB_URL\" -f supabase/seed.sql -f supabase/seed_house_style.sql",
+    "db:test": "psql \"$TEST_DB_URL\" -f supabase/tests/auth_stub.sql -f supabase/migrations/0001_fondasi.sql -f supabase/seed.sql -f supabase/migrations/0003_gratis.sql -f supabase/migrations/0004_house_style.sql -f supabase/migrations/0005_intake_style.sql -f supabase/migrations/0006_strategy_copy.sql -f supabase/migrations/0007_design_pitch.sql -f supabase/migrations/0008_video.sql -f supabase/migrations/0009_review.sql -f supabase/migrations/0010_finance.sql -f supabase/migrations/0011_publish_testimoni.sql -f supabase/migrations/0012_katalog.sql -f supabase/seed_house_style.sql -f supabase/tests/fondasi_test.sql -f supabase/tests/gratis_test.sql -f supabase/tests/house_style_test.sql -f supabase/tests/intake_test.sql -f supabase/tests/strategy_test.sql -f supabase/tests/design_test.sql -f supabase/tests/video_test.sql -f supabase/tests/review_test.sql -f supabase/tests/finance_test.sql -f supabase/tests/publish_test.sql",
+    "jobs:run": "curl -s -X POST -H \"Authorization: Bearer $CRON_SECRET\" http://localhost:3000/api/jobs/run",
+    "video:worker": "tsx --tsconfig tsconfig.json scripts/video-worker.ts",
+    "refs:upload": "node scripts/upload-refs.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.45.4",
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "nodemailer": "^6.9.15"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.10",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.6.2",
+    "@types/nodemailer": "^6.4.16",
+    "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}

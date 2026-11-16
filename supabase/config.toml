@@ -1,0 +1,3 @@
+# Konfigurasi minimal Supabase CLI. Migrasi dijalankan ke project online lewat `supabase db push --db-url`
+# (lihat scripts/supabase-migrate.sh dan .github/workflows/supabase-migrate.yml).
+project_id = "suspend-cy-web"
