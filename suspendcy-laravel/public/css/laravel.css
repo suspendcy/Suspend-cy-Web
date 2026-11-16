@@ -1,0 +1,15 @@
+/* Tambahan kecil untuk versi Laravel (sisanya sama persis dengan prototipe: suspendcy.css) */
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:16px;background:var(--void)}
+.login-card{width:min(420px,100%)}
+.login-card .brand{padding:0}
+.new-task summary{list-style:none;cursor:pointer}
+.new-task summary::-webkit-details-marker{display:none}
+.new-task[open]{position:relative}
+.new-task[open] form{position:absolute;right:0;z-index:20;width:min(560px,90vw)}
+.toolbar form{margin:0}
+.cal .ev{display:block;text-decoration:none;font-size:.74rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-left:3px solid var(--cc);padding:1px 5px;border-radius:4px;background:var(--surface-2);color:var(--text)}
+.cal .dh{padding:6px;font-size:.74rem;font-weight:700;color:var(--muted);text-transform:uppercase}
+.card a.t:hover{text-decoration:underline}
+td.late,.late{color:var(--bad)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99}
+.room-chip{border:1px solid var(--line-strong);border-radius:var(--r-pill);padding:2px 10px;font-size:.74rem;font-weight:700;color:var(--blue);letter-spacing:.06em;text-transform:uppercase}
