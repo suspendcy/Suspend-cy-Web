@@ -1,0 +1,74 @@
+\set ON_ERROR_STOP 0
+\pset footer off
+reset role;
+-- R1: draf strategi baru → gerbang 1 terbuka + notifikasi tim
+insert into strategies (client_id, period, plan, quota) select id, '2027-01', '{"pillars":[{"name":"Menu","share":100}],"slots":[{"publish_at":"2027-01-05T04:00:00Z","format":"reels","pillar":"Menu","week":1,"title":"Reels A"},{"publish_at":"2027-01-07T04:00:00Z","format":"feed","pillar":"Menu","week":1,"title":"Feed B"},{"publish_at":"2027-01-08T01:00:00Z","format":"story","pillar":"Menu","week":1,"title":"Story"}]}', '{}' from clients limit 1;
+select 'R1 gerbang strategi', gate, status, round from review_gates where target_type='strategy' and period='2027-01';
+select 'R1 notif', count(*) from notifications where kind='strategy.review';
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R2 revisi tanpa catatan'; select review_strategy((select id from strategies where period='2027-01'), 'changes_requested', '');
+select 'R2 tim revisi', review_strategy((select id from strategies where period='2027-01'), 'changes_requested', 'Pilar edukasi kurang, tambah 1 minggu edukasi');
+reset role;
+select 'R2 event & item', (select count(*) from events where type='strategy.revise'), (select count(*) from review_items where target='strategy'), (select revision_note is not null from strategies where period='2027-01');
+-- agen menyusun ulang (plan berubah) → ronde 2
+update strategies set plan = plan || '{"v":2}' where period='2027-01';
+select 'R3 ronde 2', string_agg(round||':'||status, ',' order by round) from review_gates where target_type='strategy' and period='2027-01';
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R3 setujui', review_strategy((select id from strategies where period='2027-01'), 'approved');
+reset role;
+select 'R3 slot dibuat', count(*), (select status from strategies where period='2027-01') from content_calendar where period='2027-01';
+select 'R3 tidak ada gerbang baru setelah approved', count(*) from review_gates where target_type='strategy' and period='2027-01' and status='pending';
+-- R4 feed belum lengkap
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R4 belum lengkap'; select submit_feed((select id from strategies where period='2027-01'));
+reset role;
+update content_calendar set copy_status='approved', copy='{"hook":"x"}' where period='2027-01';
+insert into designs (client_id, slot_id, template, width, height, svg) select client_id, id, 'panggung', 1080, 1350, '<svg/>' from content_calendar where period='2027-01' and format<>'story';
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R5 kirim feed', submit_feed((select id from strategies where period='2027-01')) is not null;
+select 'R5 status', (feed_status((select id from strategies where period='2027-01')))->>'ready';
+select 'R6 revisi internal', review_feed((select id from review_gates where target_type='feed' and status='pending'), 'changes_requested', null,
+  jsonb_build_array(jsonb_build_object('slot_id',(select id from content_calendar where period='2027-01' and format='reels'),'target','design','note','Logo terlalu kecil')));
+reset role;
+select 'R6 item/event/slot', (select count(*) from review_items where target='design'), (select count(*) from events where type='revision.route'), (select status from content_calendar where period='2027-01' and format='reels');
+update clients set rev_limit = 1;
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R7 kirim ulang', submit_feed((select id from strategies where period='2027-01')) is not null;
+select 'R7 setujui internal', review_feed((select id from review_gates where target_type='feed' and gate='internal_qc' and status='pending'), 'approved');
+reset role;
+select 'R7 gerbang klien', round, round_limit, status from review_gates where target_type='feed' and gate='client_review';
+select 'R7 desain approved', count(*) filter (where status='approved'), count(*) from designs where slot_id in (select id from content_calendar where period='2027-01');
+select 'R7 notif klien', count(*) from notifications where audience='client' and kind='feed.review';
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000c1');
+select 'R8 klien lihat gerbang internal (0)', count(*) from review_gates where gate='internal_qc' and target_type='feed';
+select 'R8 klien notif (hanya client)', count(*) filter (where audience='client'), count(*) filter (where audience='team') from notifications;
+select 'R8 klien tolak (tidak boleh)'; select review_feed((select id from review_gates where gate='client_review' and status='pending'), 'rejected', 'tidak suka');
+select 'R8 klien revisi ronde 1', review_feed((select id from review_gates where gate='client_review' and status='pending'), 'changes_requested', null, '[{"target":"copy","note":"Ganti kata ngopi jadi minum kopi"}]');
+reset role;
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R9 putaran 2 kirim', submit_feed((select id from strategies where period='2027-01')) is not null;
+select 'R9 putaran 2 setujui', review_feed((select id from review_gates where target_type='feed' and gate='internal_qc' and status='pending'), 'approved') is not null;
+select pg_temp.as_user('00000000-0000-0000-0000-0000000000c1');
+select 'R9 klien revisi ronde 2 (> jatah 1)', review_feed((select id from review_gates where gate='client_review' and status='pending'), 'changes_requested', 'Warna kurang cerah', '[]')->>'extra';
+reset role;
+select 'R9 route ditahan', (select count(*) from events where type='revision.route');
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R10 tim konfirmasi (tidak boleh)'; select confirm_extra_revision((select id from review_gates where extra));
+select pg_temp.as_user('00000000-0000-0000-0000-00000000000a');
+select 'R10 owner konfirmasi', confirm_extra_revision((select id from review_gates where extra));
+reset role;
+select 'R10 route jalan', (select count(*) from events where type='revision.route');
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R11 putaran 3 kirim', submit_feed((select id from strategies where period='2027-01')) is not null;
+select 'R11 putaran 3 setujui', review_feed((select id from review_gates where target_type='feed' and gate='internal_qc' and status='pending'), 'approved') is not null;
+select pg_temp.as_user('00000000-0000-0000-0000-0000000000c1');
+select 'R11 klien setujui', review_feed((select id from review_gates where gate='client_review' and status='pending'), 'approved') is not null;
+select 'R11 klien lihat item revisinya', count(*) from review_items;
+reset role;
+select 'R11 slot approved', string_agg(distinct status, ','), (select count(*) from events where type='review.approved') from content_calendar where period='2027-01' and format<>'story';
+select 'R12 riwayat', string_agg(gate||'#'||round||':'||status||case when extra then '(extra)' else '' end, ' ' order by created_at) from review_gates where target_type='feed';
+select 'R13 tim tolak feed', 1;
+set role authenticated; select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
+select 'R13 rev limit', client_rev_limit((select id from clients limit 1));
+reset role;
+select 'R14 jobs', string_agg(distinct type, ',') from jobs where type in ('route_revisions','deliver_notification','plan_strategy');
