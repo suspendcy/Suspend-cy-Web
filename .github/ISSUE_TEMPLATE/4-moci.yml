@@ -1,0 +1,40 @@
+name: "[MOCI] Perintah untuk MOCI"
+description: "MOCI, Sr Video Editor. Contoh: storyboard, edit video, reels, footage."
+title: "[MOCI] "
+labels: ["agen"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Perintah ini dibaca Claude setiap hari jam 12.00 dan 21.00 WIB, lalu diubah jadi usulan.
+        Tidak ada perubahan yang dipasang ke Studio sebelum Owner bilang "pasang".
+  - type: textarea
+    id: perintah
+    attributes:
+      label: Perintah
+      description: Apa yang harus MOCI kerjakan? Tulis sejelas mungkin.
+      placeholder: "Contoh: tombol Lunas di invoice tidak bisa diklik"
+    validations:
+      required: true
+  - type: input
+    id: halaman
+    attributes:
+      label: Halaman / menu Studio
+      description: "Di menu mana? (Dashboard, Produksi, Klien, WhatsApp, Bisnis, Tim, Pengaturan, atau halaman klien)"
+      placeholder: "Contoh: Bisnis > Invoice"
+    validations:
+      required: false
+  - type: textarea
+    id: hasil
+    attributes:
+      label: Hasil yang diinginkan
+      description: Seperti apa hasilnya kalau sudah benar?
+    validations:
+      required: true
+  - type: textarea
+    id: lampiran
+    attributes:
+      label: Lampiran
+      description: Tempel screenshot, video, atau link (Google Drive, Instagram, dll.). Gambar bisa di-drag ke sini.
+    validations:
+      required: false
