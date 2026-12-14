@@ -42,12 +42,16 @@ PASS/FIX/BLOCK PICEL.
 - Warna/kontras antar potongan seragam; tidak ada sisi gelap yang melawan arah cahaya.
 - Sumber foto tidak diperbesar > 1,3x (lembek); bila terpaksa, catat di laporan.
 - Label produk yang dijual tidak tertutup objek lain.
+- Semua isi satu gaya (foto semua / ilustrasi semua); wadah berdiri di lantai, ada AO di dalam wadah.
+- Label harga menempel ke produknya (ekor penunjuk), tidak terdampar di pinggir.
 
 ### Teknis ekspor
 - Ukuran pasti (1080×1350 / 1080×1080 / 1080×1920 / cetak 300 dpi).
 - render.mjs tanpa peringatan overflow.
 - Margin aman ≥ 56 px; zona UI story kosong.
 - Tidak ada tabrakan elemen (cek render, bukan perkiraan).
+- Atribut SVG inline yang diakhiri `/>` ditulis dengan tanda kutip (`fill="none"/>`); tanpa kutip, elemen berikutnya hilang diam-diam.
+- Arah miring tipografi bervariasi dalam satu seri (tidak semua naik ke kanan).
 
 ## Format laporan QC (ditempel di hasil)
 

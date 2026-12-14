@@ -64,7 +64,15 @@ mask), Figma, Canva.
 dari apel). Sumber foto dengan sudut kamera berbeda tidak bisa disamakan hanya dengan
 geser/putar: pilih foto dengan sudut serupa.
 
-**Kesalahan umum.** Produk melayang di atas wadah; label produk tertutup; skala acak;
+6. Satu gaya untuk semua isi wadah: semua foto ATAU semua ilustrasi 3D. Mencampur
+   kemasan vektor datar dengan buah foto membuat hasil "tempel-tempelan" (masukan SC
+   14 Des, contoh `02-v3-tempelan.jpg`).
+7. Lem visual yang membuat objek menyatu: bagian dalam wadah lebih gelap (ambient
+   occlusion), bayangan bibir wadah jatuh ke produk, kemasan punya sisi atas & samping
+   yang mengikuti arah cahaya, wadah berdiri di lantai dengan roda/kaki dan bayangan
+   lantai, satu lapisan cahaya global di atas semua.
+
+**Kesalahan umum.** Campuran foto dan vektor datar; wadah melayang tanpa kaki/lantai; produk melayang di atas wadah; label produk tertutup; skala acak;
 semua produk menghadap sudut yang sama persis (kaku); lapisan depan terlalu pekat.
 
 **QC.** Setiap produk yang dijual punya nama terbaca. Tidak ada produk yang melayang
@@ -93,7 +101,9 @@ Balance, Match Color, layer bayangan dengan Multiply).
    cahaya. Warna bayangan = versi gelap warna latar, bukan hitam netral.
 6. Extrusion headline dan bayangan produk harus searah.
 
-**Pertimbangan teknis.** Bayangan yang ada di foto asli sering terpotong saat isolasi;
+**Pertimbangan teknis.** Foto dengan sisi bayangan keras (separuh objek hampir hitam)
+sebaiknya DITOLAK, bukan diperbaiki: uji 14 Des mencoba mengangkat bayangan jeruk dan
+menyamakan rona, hasilnya kusam/kehijauan. Minta foto dengan cahaya merata. Bayangan yang ada di foto asli sering terpotong saat isolasi;
 lebih baik buang lalu buat ulang. Foto dengan sisi gelap kuat (jeruk di uji 02) tetap
 terlihat tidak cocok bila desain terang: pilih foto dengan cahaya merata.
 

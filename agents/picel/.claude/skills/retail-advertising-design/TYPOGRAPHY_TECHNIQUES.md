@@ -24,8 +24,12 @@ Photoshop (Warp Text), Figma, Canva.
    ramping) atau font brand bila punya bobot Black/Heavy.
 3. Leading rapat 0,86–0,95; tracking 0 sampai sedikit negatif untuk display.
 4. Kata kunci (angka, GRATIS, %, harga) 1,2–1,6x lebih besar dari kata pengantar.
-5. Miringkan seluruh blok −4° sampai −12° untuk energi; jangan memiringkan baris
-   sendiri-sendiri dengan sudut berbeda.
+5. Beri energi lewat arah, dan VARIASIKAN arahnya antar desain dalam satu kampanye/feed
+   (masukan SC 14 Des: "semuanya miring kiri" terasa monoton). Pilihan: naik ke kanan
+   (−4° … −12°), turun ke kanan (+3° … +6°), lurus melengkung (arc lewat SVG textPath),
+   atau lurus bertumpuk. Dalam satu desain, elemen pendukung (pita, badge, kupon) boleh
+   berlawanan arah dengan headline supaya seimbang, tapi maksimal 2 sudut. Jangan
+   memiringkan baris headline sendiri-sendiri dengan sudut berbeda.
 6. Untuk headline diagonal di atas pita: putar pita dan teks dalam SATU wadah
    (lihat LEARNING_LOG, kegagalan member v1).
 
@@ -33,7 +37,7 @@ Photoshop (Warp Text), Figma, Canva.
 Pakai `white-space:nowrap` untuk baris yang tidak boleh patah. Angka harga pakai format
 Indonesia: `Rp35.900`, titik ribuan, tanpa spasi setelah Rp.
 
-**Kesalahan umum.** Terlalu banyak kata; 3+ font; kemiringan berbeda tiap elemen; teks
+**Kesalahan umum.** Semua desain satu seri miring ke arah yang sama; terlalu banyak kata; 3+ font; kemiringan berbeda tiap elemen; teks
 melewati tepi pita/kanvas; kata penting dipotong baris; huruf kapital semua untuk kalimat
 panjang (sulit dibaca).
 

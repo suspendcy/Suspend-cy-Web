@@ -59,6 +59,27 @@ Diambil hanya prinsipnya; semua uji memakai merek, produk, harga dan tanggal fik
 4. Tabrakan elemen miring hanya terlihat setelah render: selalu render dan lihat.
 5. Selalu cek thumbnail 20% sebelum menyatakan lulus.
 
+## 14 Des 2026: revisi dari masukan SC
+
+Masukan: (1) gambar 2 latar biru masih "tempel-tempelan", (2) harga terlalu ke samping,
+(3) tipografi sudah oke tapi kurang variatif, semuanya miring ke kiri (naik ke kanan).
+
+| Masukan | Penyebab yang ditemukan | Perbaikan | File |
+|---|---|---|---|
+| Tempel-tempelan | Campur kemasan vektor datar + buah foto; jeruk bersisi gelap; keranjang tanpa kaki/roda (ternyata hilang karena bug SVG, lihat bawah); tidak ada AO | Semua isi jadi ilustrasi 3D satu gaya (sisi atas & samping searah cahaya, kilap), AO di dalam keranjang, bayangan bibir ke produk, roda + lantai + bayangan lantai, cahaya global | `02-v3-tempelan.jpg` → `02-keranjang-beli2gratis1.jpg` |
+| Harga ke samping | Label di pinggir kanvas, jauh dari produk | Label menumpang tepi keranjang dengan ekor penunjuk ke produknya, tidak menutup nama | contoh 02 |
+| Semua miring kiri | Ketiga headline diputar ke arah yang sama | 01 turun ke kanan (+4°) dengan pita & badge berlawanan; 02 lurus melengkung (SVG textPath); 03 tetap naik ke kanan (−10°) dengan kupon berlawanan (+7°) | 01, 02, 03 |
+| (temuan sendiri) | Jeruk di contoh 01 juga bersisi gelap | Diganti apel kedua yang lebih kecil & sedikit digelapkan (kedalaman) | contoh 01 |
+
+Bug teknis baru: di SVG inline dalam HTML, `stroke-linecap=round/>` tanpa kutip membuat
+nilai atribut menjadi "round/" dan elemen tidak tertutup, sehingga semua elemen setelahnya
+(gagang, kaki, roda keranjang) tidak tampil tanpa pesan error. Aturan: selalu beri kutip.
+
+Uji perbaikan foto bersisi gelap (angkat bayangan per kolom + samakan rona HSV) gagal:
+hasil kusam/kehijauan. Status teknik 6 tetap "teruji sebagian"; aturan: tolak sumber seperti itu.
+
+Status SC atas revisi ini: menunggu tinjauan.
+
 ## Format entri berikutnya
 ```
 ## <tanggal>: <klien/uji>

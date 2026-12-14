@@ -60,6 +60,9 @@ tapi kecil, sehingga tidak ada yang hilang dan tidak ada yang berebut perhatian.
 2. Tetapkan skala: mis. hook 170 px, harga 52 px, nama 24 px, coret 22 px, periode 30 px,
    S&K 19 px (dipakai di contoh 02).
 3. Label harga = kartu putih dengan outline + bayangan offset supaya terbaca di latar ramai.
+   Taruh label MENEMPEL pada produknya (menumpang tepi wadah/produk, ekor penunjuk ke
+   produk), bukan jauh di pinggir kanvas (masukan SC 14 Des: "harga terlalu ke samping").
+   Label tidak boleh menutup nama produk.
 4. Satu harga utama per produk; jangan menampilkan 3 angka berbeda untuk produk yang sama.
 
 **Pertimbangan teknis.** Aturan iklan (EPI/UU PK): harga coret harus harga normal yang
