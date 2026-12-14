@@ -123,3 +123,12 @@ Data di database artefak: agentchats/picel_umum, post.design di agentchats/cyter
 ## Skill dari GitHub (14 Des 2026)
 
 15 skill profesional terpasang di [`picel/.claude/skills/`](picel/.claude/skills/), daftar, sumber, lisensi, dependensi, dan hasil uji ada di [`picel/README.md`](picel/README.md). Skill ini dipakai saat PICEL dijalankan lewat Claude Code (thread/GitHub Issue). Studio tetap memakai 21 skill bawaan di atas.
+
+Skill kustom **retail-advertising-design** (14 Des 2026) ada di folder yang sama: iklan ritel, headline 3D, compositing produk, hierarki promo. Dipilih otomatis oleh router untuk permintaan promo ritel (jalur `retail-ad`). Teknik yang belum teruji tercatat di LEARNING_LOG-nya dan tidak boleh diklaim dikuasai.
+
+### Aturan pemakaian skill (wajib)
+
+- Sebelum mengerjakan permintaan desain, tentukan jalur dengan `node agents/picel/tools/router.mjs "<permintaan>"` atau tabel di [`picel/SKILL_ROUTING.md`](picel/SKILL_ROUTING.md), lalu baca SKILL.md skill utama jalur itu.
+- Urutan: gerbang brand (design-context klien ini) → skill utama → pendukung (typography, layout-composition, color-palette) → produksi gratis (render.mjs / canvas-design) → design-critique → QC 10 kriteria.
+- Prioritas: brand guideline klien > brief proyek > skill khusus > skill umum; spesifikasi 11 bagian dan QC Studio tetap wadahnya; hak cipta & orisinalitas selalu; API berbayar (imagegen.py, videogen.py) ditahan.
+- Konflik antar-skill dan penyelesaiannya: [`picel/SKILL_INTEGRATION.md`](picel/SKILL_INTEGRATION.md). Daftar lengkap: [`picel/PICEL_SKILL_INDEX.md`](picel/PICEL_SKILL_INDEX.md).

@@ -2,7 +2,9 @@
 
 Dipasang 14 Des 2026 atas permintaan SC, memakai CLI resmi `npx skills add` (dijalankan di folder ini, target Claude Code). Isi SKILL.md dan script **tidak diubah** dari sumbernya; versi persis tercatat di `skills-lock.json` (commit + hash). Untuk memulihkan: `cd agents/picel && npx skills install`.
 
-Lokasi: `agents/picel/.claude/skills/<nama-skill>/`. Claude Code yang dijalankan dari `agents/picel/` memuat skill ini otomatis.
+Lokasi: `agents/picel/.claude/skills/<nama-skill>/`.
+
+Orkestrasi: [PICEL_SKILL_INDEX.md](PICEL_SKILL_INDEX.md) · [SKILL_ROUTING.md](SKILL_ROUTING.md) · [SKILL_INTEGRATION.md](SKILL_INTEGRATION.md) · [routing.json](routing.json) · router `tools/router.mjs` · uji `tests/routing.test.mjs`. Claude Code yang dijalankan dari `agents/picel/` memuat skill ini otomatis.
 
 ## Skill terpasang (15)
 
@@ -50,3 +52,11 @@ Lokasi: `agents/picel/.claude/skills/<nama-skill>/`. Claude Code yang dijalankan
 - `audit.mjs`: jalan, 0 gagal kontras.
 - canvas-design: 54/54 font TTF terbaca.
 - `imagegen.py`: tanpa key berhenti dengan pesan "no image API key found" (sesuai harapan).
+
+## Skill kustom
+
+| Skill | Sumber | Lisensi | Isi |
+|---|---|---|---|
+| retail-advertising-design | Suspendcy (dibuat PICEL 14 Des 2026 dari 3 referensi iklan ritel SC, prinsip saja) | Internal; aset contoh MIT/BSD/Apache (lihat examples/SOURCES.md) | 7 dokumen (SKILL, tipografi, compositing, layout, hook, QC, learning log), 2 skrip, 3 contoh uji fiktif |
+
+Tidak tercatat di `skills-lock.json` (bukan dari GitHub); `npx skills list` menampilkannya sebagai "untracked", dan itu wajar.

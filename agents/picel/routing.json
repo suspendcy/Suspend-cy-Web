@@ -1,0 +1,263 @@
+{
+ "version": "2026-12-14b",
+ "note": "Sumber tunggal routing skill PICEL. Dipakai oleh router.mjs (uji & produksi terjadwal) dan disalin ke Studio (PC_ROUTES). Ubah di sini, lalu jalankan ulang uji.",
+ "hold": [
+  "image-generation"
+ ],
+ "always": {
+  "gate": [
+   "design-context"
+  ],
+  "support": [
+   "typography",
+   "layout-composition"
+  ],
+  "qc": [
+   "design-critique"
+  ]
+ },
+ "precedence": [
+  "critique",
+  "final-artwork",
+  "brand-identity",
+  "retail-ad",
+  "product-compositing",
+  "photo-manipulation",
+  "typography-ad",
+  "poster",
+  "editorial",
+  "banner",
+  "social",
+  "general"
+ ],
+ "routes": [
+  {
+   "id": "critique",
+   "name": "Kritik & evaluasi desain",
+   "match": "evaluasi|kritik|review desain|nilai desain|cek desain|audit desain|feedback desain|critique|apa yang salah|kenapa (desain|poster|feed|iklan)",
+   "primary": [
+    "design-critique"
+   ],
+   "support": [
+    "color-palette"
+   ],
+   "studio": [
+    "/evaluasi-desain",
+    "/cek-kontras",
+    "/cek-brand"
+   ],
+   "produce": "Capture → checklist design-critique → contrast.py → skor 10 kriteria Studio (lolos ≥ 16/20, keterbacaan 2/2)."
+  },
+  {
+   "id": "final-artwork",
+   "name": "Produksi artwork final",
+   "match": "final artwork|artwork final|file final|ekspor|export|resize|semua ukuran|serah(kan)? file|kirim ke percetakan|master file|packaging file|siapkan file",
+   "primary": [
+    "graphic-design"
+   ],
+   "support": [
+    "poster-design",
+    "design-critique"
+   ],
+   "studio": [
+    "/spek-sosmed",
+    "/poster"
+   ],
+   "produce": "render.mjs (ukuran persis, --scale 2 bila perlu) → export-sizes.py (Pillow, gratis) → spesifikasi cetak dari poster-design (bleed 3 mm, 300 DPI, cek CMYK) → design-critique sebelum serah."
+  },
+  {
+   "id": "brand-identity",
+   "name": "Proyek identitas brand",
+   "match": "logo|logotype|logomark|identitas (visual|brand)|brand ?kit|branding|rebrand|brand guideline|panduan brand|maskot|visual identity|brand identity",
+   "primary": [
+    "brand-identity"
+   ],
+   "support": [
+    "color-palette",
+    "typography",
+    "ai-graphic-design"
+   ],
+   "studio": [
+    "/analisis-guideline",
+    "/sistem-visual",
+    "/palet-warna",
+    "/sistem-tipografi",
+    "/panduan-visual"
+   ],
+   "produce": "Logo SVG dari kode (bukan AI berbayar) → papan presentasi render.mjs → vektorisasi & cek HKI dari ai-graphic-design → simpan hasil ke profil brand klien (design-context per klien)."
+  },
+  {
+   "id": "retail-ad",
+   "name": "Iklan ritel & promo harga",
+   "match": "supermarket|minimarket|swalayan|toserba|hypermarket|grosir|ritel|retail|katalog promo|harga coret|coret harga|beli \\d+ gratis \\d+|buy \\d+ get \\d+|\\b\\d\\+\\d\\b|bundling|promo (member|mingguan|akhir pekan|weekend|gajian|kemerdekaan|harbolnas)|harga (spesial|member|hemat)|flash sale|serbu|cashback|kupon belanja|promo belanja",
+   "primary": [
+    "retail-advertising-design"
+   ],
+   "support": [
+    "ad-creative-design",
+    "poster-design",
+    "color-palette",
+    "canvas-design"
+   ],
+   "tools": [
+    "rembg + retail-advertising-design/scripts/isolate.py",
+    "retail-advertising-design/scripts/qc_sheet.py",
+    "Pillow"
+   ],
+   "studio": [
+    "/iklan",
+    "/poster",
+    "/hierarki-visual"
+   ],
+   "produce": "Fakta promo dari brief (tanpa mengarang) → pola A/B/C → headline 3D/outline/gradasi → isolate.py foto produk asli klien → bayangan searah → render.mjs → qc_sheet.py + QUALITY_CONTROL.md. Interaksi tangan/manusia belum teruji: minta foto klien."
+  },
+  {
+   "id": "product-compositing",
+   "name": "Compositing produk",
+   "match": "mockup|compositing|composite|foto produk|product shot|packshot|produk (di|dengan|ditaruh|diletakkan)|kemasan|packaging|label produk|produk.*(latar|background)",
+   "primary": [
+    "product-mockup"
+   ],
+   "support": [
+    "graphic-design",
+    "color-palette"
+   ],
+   "tools": [
+    "rembg (Claude-Background-Removal-Plugin di repo)",
+    "Pillow"
+   ],
+   "studio": [
+    "/kemasan",
+    "/konsep-visual"
+   ],
+   "produce": "Foto produk asli klien → rembg (potong latar) → komposisi HTML/SVG: latar, bayangan kontak, cahaya searah → render.mjs. Produk tidak boleh diubah. Jalur AI product-mockup DITAHAN."
+  },
+  {
+   "id": "photo-manipulation",
+   "name": "Manipulasi & retouch foto",
+   "match": "retouch|retus|edit foto|manipulasi|hapus (latar|background|bg)|remove background|ganti (latar|background)|color grading|grading|koreksi warna|perbaiki foto|cutout|cut[- ]out|foto (gelap|terang|pucat)|duotone|double exposure|kolase|collage",
+   "primary": [],
+   "support": [
+    "graphic-design",
+    "color-palette"
+   ],
+   "tools": [
+    "rembg (Claude-Background-Removal-Plugin di repo)",
+    "Pillow / OpenCV",
+    "Photopea (manual, browser)"
+   ],
+   "studio": [],
+   "produce": "TIDAK ADA skill khusus. Potong latar: rembg. Koreksi cahaya/warna/grading/duotone/kolase: Pillow/OpenCV atau HTML/CSS blend + render.mjs. Retouch wajah/kulit tingkat studio: manusia atau Photopea manual. Edit AI DITAHAN."
+  },
+  {
+   "id": "typography-ad",
+   "name": "Iklan (termasuk iklan berbasis tipografi)",
+   "match": "iklan|\\bads?\\b|meta ads|facebook ads|instagram ads|google ads|display ads|sponsored|boost post|promosi berbayar|paid|performance max|\\biab\\b|retargeting|a/b",
+   "primary": [
+    "ad-creative-design",
+    "typography"
+   ],
+   "support": [
+    "layout-composition",
+    "color-palette"
+   ],
+   "studio": [
+    "/iklan",
+    "/hierarki-visual"
+   ],
+   "produce": "AIDA + CTA dari ad-creative-design; tipografi sebagai visual utama: skala & pasangan font dari typography, teks ≤ 20 kata. Render tiap ukuran persis (render.mjs) + 2-4 varian A/B satu sumbu."
+  },
+  {
+   "id": "poster",
+   "name": "Poster promosi",
+   "match": "poster|flyer|flier|pamflet|selebaran|baliho|spanduk|x-?banner|standing banner|leaflet|brosur|event poster|poster acara",
+   "primary": [
+    "poster-design"
+   ],
+   "support": [
+    "typography",
+    "layout-composition",
+    "color-palette",
+    "canvas-design"
+   ],
+   "studio": [
+    "/poster",
+    "/brosur",
+    "/key-visual"
+   ],
+   "produce": "Kerangka komposisi poster-design + hierarki 4 level → HTML/SVG → render.mjs (atau canvas-design untuk poster yang dipimpin visual/seni) → spesifikasi cetak."
+  },
+  {
+   "id": "editorial",
+   "name": "Layout editorial",
+   "match": "editorial|majalah|magazine|\\bbuku\\b|\\bbook\\b|zine|katalog|catalog|lookbook|company profile|compro|annual report|laporan tahunan|newsletter cetak|\\be-?book\\b|halaman ganda|spread|layout halaman|artikel panjang",
+   "primary": [
+    "layout-composition",
+    "typography"
+   ],
+   "support": [
+    "canvas-design",
+    "color-palette"
+   ],
+   "studio": [
+    "/brosur",
+    "/presentasi",
+    "/hierarki-visual"
+   ],
+   "produce": "Grid modul + skala tipe editorial (pasangan serif/sans dari typography) → HTML per halaman → render.mjs --pdf. Dokumen multi-halaman panjang tetap terbatas (lihat celah)."
+  },
+  {
+   "id": "banner",
+   "name": "Banner web, email, acara",
+   "match": "banner|header email|email header|hero image|cover (facebook|linkedin|youtube)|sampul|announcement bar|web banner",
+   "primary": [
+    "banner-design"
+   ],
+   "support": [
+    "typography",
+    "layout-composition"
+   ],
+   "studio": [
+    "/banner"
+   ],
+   "produce": "Pola split/centered/asimetris + satu CTA utama → render.mjs ukuran persis."
+  },
+  {
+   "id": "social",
+   "name": "Grafis media sosial",
+   "match": "feed|post(ingan)?|konten (ig|instagram|sosmed|media sosial)|story|stories|reels? cover|cover reels|carousel|karosel|slide ig|instagram|\\big\\b|tiktok|linkedin|facebook|pinterest|threads|sosmed|media sosial|social media",
+   "primary": [
+    "social-media-graphic"
+   ],
+   "support": [
+    "typography",
+    "layout-composition",
+    "color-palette"
+   ],
+   "studio": [
+    "/spek-sosmed",
+    "Feed IG"
+   ],
+   "produce": "Ukuran & safe zone platform dari social-media-graphic → HTML/CSS template (carousel konsisten) → render.mjs. Copy dari Cyter apa adanya."
+  },
+  {
+   "id": "general",
+   "name": "Grafis umum / ukuran khusus",
+   "match": ".",
+   "primary": [
+    "graphic-design"
+   ],
+   "support": [
+    "typography",
+    "layout-composition",
+    "color-palette",
+    "canvas-design"
+   ],
+   "studio": [
+    "/konsep-visual",
+    "/arah-desain"
+   ],
+   "produce": "graphic-design jalur kode (HTML/CSS/SVG) → render.mjs. canvas-design untuk karya seni/visual ekspresif."
+  }
+ ]
+}
