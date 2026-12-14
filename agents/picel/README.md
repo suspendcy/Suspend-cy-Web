@@ -52,3 +52,11 @@ Orkestrasi: [PICEL_SKILL_INDEX.md](PICEL_SKILL_INDEX.md) · [SKILL_ROUTING.md](S
 - `audit.mjs`: jalan, 0 gagal kontras.
 - canvas-design: 54/54 font TTF terbaca.
 - `imagegen.py`: tanpa key berhenti dengan pesan "no image API key found" (sesuai harapan).
+
+## Skill kustom
+
+| Skill | Sumber | Lisensi | Isi |
+|---|---|---|---|
+| retail-advertising-design | Suspendcy (dibuat PICEL 14 Des 2026 dari 3 referensi iklan ritel SC, prinsip saja) | Internal; aset contoh MIT/BSD/Apache (lihat examples/SOURCES.md) | 7 dokumen (SKILL, tipografi, compositing, layout, hook, QC, learning log), 2 skrip, 3 contoh uji fiktif |
+
+Tidak tercatat di `skills-lock.json` (bukan dari GitHub); `npx skills list` menampilkannya sebagai "untracked", dan itu wajar.

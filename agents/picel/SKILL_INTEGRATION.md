@@ -1,6 +1,6 @@
 # PICEL · Integrasi Skill
 
-Cara 15 skill GitHub, 21 skill Studio, dan aturan inti PICEL bekerja bersama tanpa saling bertentangan.
+Cara 15 skill GitHub, 1 skill kustom (retail-advertising-design), 21 skill Studio, dan aturan inti PICEL bekerja bersama tanpa saling bertentangan.
 
 ## 1. Arsitektur berlapis
 
@@ -54,6 +54,8 @@ Wadah output tetap **spesifikasi 11 bagian Studio**. Skill GitHub mengisi isinya
 **Poster promosi:** design-context → poster-design (kerangka, hierarki) → typography → render.mjs → design-critique → artwork final (bleed, DPI, CMYK).
 
 **Iklan tipografi:** design-context → ad-creative-design (AIDA, CTA) + typography (tipe sebagai visual) → layout → render semua ukuran → 2-4 varian A/B → design-critique.
+
+**Iklan ritel:** brief Cya → design-context → retail-advertising-design (pola A/B/C, headline 3D, isolate.py, bayangan searah, hierarki harga-periode-S&K) → render.mjs → qc_sheet.py + QUALITY_CONTROL.md ritel → design-critique. Konflik dengan product-mockup diselesaikan oleh presedensi: retail-ad menang bila ada konteks promo/ritel; product-mockup tetap untuk foto produk tanpa promo. Celah: interaksi tangan/manusia belum teruji (butuh foto klien).
 
 **Compositing produk:** foto asli klien → rembg → product-mockup (staging, bayangan, cahaya) → render.mjs → design-critique (produk tidak berubah).
 

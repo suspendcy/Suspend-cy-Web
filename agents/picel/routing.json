@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14",
+ "version": "2026-12-14b",
  "note": "Sumber tunggal routing skill PICEL. Dipakai oleh router.mjs (uji & produksi terjadwal) dan disalin ke Studio (PC_ROUTES). Ubah di sini, lalu jalankan ulang uji.",
  "hold": [
   "image-generation"
@@ -20,6 +20,7 @@
   "critique",
   "final-artwork",
   "brand-identity",
+  "retail-ad",
   "product-compositing",
   "photo-manipulation",
   "typography-ad",
@@ -84,6 +85,31 @@
     "/panduan-visual"
    ],
    "produce": "Logo SVG dari kode (bukan AI berbayar) → papan presentasi render.mjs → vektorisasi & cek HKI dari ai-graphic-design → simpan hasil ke profil brand klien (design-context per klien)."
+  },
+  {
+   "id": "retail-ad",
+   "name": "Iklan ritel & promo harga",
+   "match": "supermarket|minimarket|swalayan|toserba|hypermarket|grosir|ritel|retail|katalog promo|harga coret|coret harga|beli \\d+ gratis \\d+|buy \\d+ get \\d+|\\b\\d\\+\\d\\b|bundling|promo (member|mingguan|akhir pekan|weekend|gajian|kemerdekaan|harbolnas)|harga (spesial|member|hemat)|flash sale|serbu|cashback|kupon belanja|promo belanja",
+   "primary": [
+    "retail-advertising-design"
+   ],
+   "support": [
+    "ad-creative-design",
+    "poster-design",
+    "color-palette",
+    "canvas-design"
+   ],
+   "tools": [
+    "rembg + retail-advertising-design/scripts/isolate.py",
+    "retail-advertising-design/scripts/qc_sheet.py",
+    "Pillow"
+   ],
+   "studio": [
+    "/iklan",
+    "/poster",
+    "/hierarki-visual"
+   ],
+   "produce": "Fakta promo dari brief (tanpa mengarang) → pola A/B/C → headline 3D/outline/gradasi → isolate.py foto produk asli klien → bayangan searah → render.mjs → qc_sheet.py + QUALITY_CONTROL.md. Interaksi tangan/manusia belum teruji: minta foto klien."
   },
   {
    "id": "product-compositing",

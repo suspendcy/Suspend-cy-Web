@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset=utf-8><style>
+@font-face{font-family:D;src:url(../../canvas-design/canvas-fonts/EricaOne-Regular.ttf)}
+@font-face{font-family:B;src:url(../../canvas-design/canvas-fonts/Outfit-Bold.ttf)}
+@font-face{font-family:R;src:url(../../canvas-design/canvas-fonts/Outfit-Regular.ttf)}
+*{box-sizing:border-box}body{margin:0}
+.c{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:B;background:#1f3c88}
+.diag{position:absolute;left:-100px;top:560px;width:1400px;height:900px;background:linear-gradient(180deg,#ffe14d,#ffc21a);transform:rotate(-8deg)}
+.burst{position:absolute;left:540px;top:640px;width:900px;height:900px;margin:-450px;background:repeating-conic-gradient(rgba(255,255,255,.35) 0 5deg,transparent 5deg 12deg);border-radius:50%;-webkit-mask:radial-gradient(circle,#000 20%,transparent 70%)}
+.logo{position:absolute;left:60px;top:50px;color:#fff;font-size:30px;display:flex;gap:12px;align-items:center}
+.logo i{width:50px;height:50px;border-radius:50%;background:#ff4d4d;font-style:normal;display:grid;place-items:center}
+/* CSS headline: outline + stacked extrusion via text-shadow */
+.h1{position:absolute;left:0;right:0;top:120px;text-align:center;font-family:D;font-size:170px;line-height:.92;transform:rotate(-4deg)}
+.h1.bk{color:#0d1f4f;-webkit-text-stroke:22px #0d1f4f;text-shadow:2px 2px 0 #0d1f4f,4px 4px 0 #0d1f4f,6px 6px 0 #0d1f4f,8px 8px 0 #0d1f4f,10px 10px 0 #0d1f4f,12px 12px 0 #0d1f4f,14px 14px 0 #0d1f4f,18px 22px 24px rgba(0,0,0,.45)}
+.h1.fr span{background:linear-gradient(180deg,#fff 35%,#ffe14d 62%,#ff9d00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.h1.hi{color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.9);transform:rotate(-4deg) translate(-3px,-3px)}
+.sub{position:absolute;left:0;right:0;top:500px;text-align:center;color:#fff;font-size:34px;letter-spacing:.04em}
+.sub b{background:#ff4d4d;padding:4px 16px;border-radius:8px}
+.cart{position:absolute;left:130px;top:600px;width:820px;height:560px;transform:scale(1.06);transform-origin:50% 100%}
+.p{position:absolute;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35))}
+.pack{position:absolute;border-radius:12px;color:#fff;font-family:B;text-align:center;box-shadow:inset -18px 0 0 rgba(0,0,0,.18),0 6px 10px rgba(0,0,0,.3);display:grid;align-content:start;padding-top:26px;line-height:1.05}
+.tag{position:absolute;background:#fff;border-radius:18px;padding:14px 20px;box-shadow:0 8px 0 #0d1f4f;border:4px solid #0d1f4f;color:#0d1f4f}
+.tag .n{font-size:24px}.tag s{font-family:R;font-size:22px;color:#777}.tag .pr{font-family:D;font-size:52px;color:#e0221b;line-height:1}
+.bar{position:absolute;left:0;right:0;bottom:0;height:120px;background:#0d1f4f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 60px;font-size:30px}
+.bar .cta{background:#ff4d4d;padding:16px 32px;border-radius:50px}
+.tc{position:absolute;left:60px;bottom:132px;font-family:R;font-size:19px;color:#0d1f4f}
+</style></head><body><div class=c>
+<div class=diag></div><div class=burst></div>
+<div class=logo><i>🛒</i>TOKO KITA · FIKTIF</div>
+<div class="h1 bk">BELI 2<br>GRATIS 1</div><div class="h1 fr"><span>BELI 2</span><br><span>GRATIS 1</span></div>
+<div class=sub><b>Khusus akhir pekan</b> untuk semua produk beku pilihan</div>
+<div class=cart>
+<svg viewBox="0 0 780 520" width=780 height=520 style="position:absolute;inset:0">
+ <!-- back wall of basket -->
+ <path d="M90 120 L700 120 L640 400 L160 400 Z" fill="#c9d3e8" stroke="#8a97b5" stroke-width="6"/>
+ <g stroke="#8a97b5" stroke-width="4">
+ <line x1="160" y1="120" x2="200" y2="400"/><line x1="260" y1="120" x2="280" y2="400"/><line x1="360" y1="120" x2="365" y2="400"/><line x1="460" y1="120" x2="450" y2="400"/><line x1="560" y1="120" x2="535" y2="400"/><line x1="650" y1="120" x2="615" y2="400"/></g>
+</svg>
+<!-- products in basket (between back and front) -->
+<div class=pack style="left:170px;top:60px;width:190px;height:250px;background:#e0221b;transform:rotate(-10deg)"><div style="font-size:44px">NUGET</div><div style="font-size:20px;font-family:R">Ayam renyah · 500 g</div></div>
+<div class=pack style="left:340px;top:30px;width:200px;height:270px;background:#ff8a00;transform:rotate(4deg)"><div style="font-size:40px">SOSIS</div><div style="font-size:20px;font-family:R">Sapi bakar · 500 g</div></div>
+<div class=pack style="left:510px;top:70px;width:180px;height:230px;background:#2a9d5c;transform:rotate(12deg)"><div style="font-size:38px">BAKSO</div><div style="font-size:20px;font-family:R">Ikan · 400 g</div></div>
+<img class=p src=assets/g_orange_f.png style="left:40px;top:170px;width:160px">
+<img class=p src=assets/g_apple.png style="left:650px;top:175px;width:140px">
+<svg viewBox="0 0 780 520" width=780 height=520 style="position:absolute;inset:0">
+ <!-- front face of basket: grid occludes product bottoms -->
+ <defs><linearGradient id=m x1=0 x2=0 y1=0 y2=1><stop offset=0 stop-color="#e9eef8"/><stop offset=1 stop-color="#a9b6d3"/></linearGradient>
+ <pattern id=g width=46 height=40 patternUnits=userSpaceOnUse><rect width=46 height=40 fill="none" stroke="#6f7fa3" stroke-width=7/></pattern></defs>
+ <path d="M60 200 L730 200 L660 430 L130 430 Z" fill="url(#m)" opacity=".22"/>
+ <path d="M60 200 L730 200 L660 430 L130 430 Z" fill="url(#g)"/>
+ <path d="M40 195 L760 195" stroke="#3d4d74" stroke-width=16 stroke-linecap=round/>
+ <path d="M760 195 L800 120 L860 120" stroke="#3d4d74" stroke-width=14 fill=none stroke-linecap=round/>
+ <path d="M130 430 L120 470 L680 470" stroke="#3d4d74" stroke-width=10 fill=none/>
+ <ellipse cx="390" cy="508" rx="330" ry="14" fill="rgba(0,0,0,.35)" filter="blur(4px)"/>
+ <circle cx="170" cy="490" r="22" fill="#222"/><circle cx="630" cy="490" r="22" fill="#222"/>
+</svg>
+</div>
+<div class=tag style="left:30px;top:1010px;transform:rotate(-6deg)"><div class=n>Nuget Ayam 500 g</div><s>Rp42.900</s><div class=pr>Rp35.900</div></div>
+<div class=tag style="right:30px;top:1000px;transform:rotate(5deg)"><div class=n>Sosis Sapi 500 g</div><s>Rp39.900</s><div class=pr>Rp33.500</div></div>
+<div class=tc>*Gratis 1 produk termurah. Berlaku 19 – 20 Des 2026 selama persediaan ada. Ilustrasi fiktif.</div>
+<div class=bar><span>Sabtu – Minggu, 19 – 20 Des</span><span class=cta>Cek promo di toko →</span></div>
+</div></body></html>

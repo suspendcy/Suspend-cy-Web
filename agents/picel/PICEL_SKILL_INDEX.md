@@ -24,6 +24,12 @@ Dokumen terkait: [SKILL_ROUTING.md](SKILL_ROUTING.md) (kapan skill dipakai) · [
 | [design-critique](.claude/skills/design-critique/SKILL.md) | QC (selalu) | Kritik berurutan + `audit.mjs` (kontras, overflow) | audit.mjs (Playwright) | – |
 | [image-generation](.claude/skills/image-generation/SKILL.md) | **DITAHAN** | Pipeline gambar AI multi-model; `export-sizes.py` (Pillow, gratis, boleh dipakai) | Hanya `export-sizes.py` | Seluruh `imagegen.py` |
 
+## 1b. Skill kustom Suspendcy (1, dibuat 14 Des 2026)
+
+| Skill | Lapisan | Kemampuan inti | Jalur produksi gratis | Status uji |
+|---|---|---|---|---|
+| [retail-advertising-design](.claude/skills/retail-advertising-design/SKILL.md) | Spesialis (jalur `retail-ad`) | Iklan ritel: headline 3D/outline/gradasi, isolasi & compositing produk, bayangan searah, keranjang/grup produk, pita diagonal, hierarki harga-periode-S&K, QC ritel | `scripts/isolate.py` (rembg), `scripts/qc_sheet.py`, HTML/SVG → render.mjs | 6 teknik teruji, 4 teruji sebagian; interaksi tangan/manusia belum teruji ([LEARNING_LOG](.claude/skills/retail-advertising-design/LEARNING_LOG.md)) |
+
 ## 2. Skill Suspend-cy di Studio (21) dan pasangan GitHub-nya
 
 Skill Studio menghasilkan **spesifikasi 11 bagian** dan QC 10 kriteria; skill GitHub mengisi keahliannya dan membuat file.
