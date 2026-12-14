@@ -1,0 +1,110 @@
+{
+  "skills": {
+    "ad-creative-design": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "b9c2cc8615220d7f75c0fd6c5b87577fd698a7e06e2743ee73782f132d2a2a39",
+      "skillPath": "skills/ad-creative-design/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "ai-graphic-design": {
+      "commit": "7d9d03b290f076e51d0b574659cda2ca9347651e",
+      "computedHash": "85b1a19ea70b28f9e867b7cb1f011e5ab258d55090b5249486a30ff80d0df6e3",
+      "skillPath": "SKILL.md",
+      "source": "designrique/ai-graphic-design-skill",
+      "sourceType": "github"
+    },
+    "banner-design": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "c054362d20704afde94914250b973d87bcd19fa439ef98530f2415c9a460f09e",
+      "skillPath": "skills/banner-design/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "brand-identity": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "bdef5ba763759e61a9773268ffd5fc9282b36fc98ee07e86f246a0c65250d29b",
+      "skillPath": "skills/brand-identity/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "canvas-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "1866477474e694f562261008bb6a817e53f027b6347b062fbd1e2ee2eb83f20d",
+      "skillPath": "skills/canvas-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "color-palette": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "9fdd4322b0eb8a958c63eec56972ba9e35d4f1d4858e8c38b41424b289b48431",
+      "skillPath": "skills/color-palette/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "design-context": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "594bdc268620e31dd696a71c0724a63056f1465ebf52d77b92332b28daee7a6f",
+      "skillPath": "skills/design-context/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "design-critique": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "c5b39328fc8e01641b7d8b473ecbdf4c8266403e828ff07225f4bebbe20d7b00",
+      "skillPath": "skills/design-critique/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "graphic-design": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "2ce6e56059ddadfc18b586a12bddaf0ec67ac04465ec5b810c2db9a27f717dfc",
+      "skillPath": "skills/graphic-design/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "image-generation": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "0bc3c1897f75592bddcdb23e8cd83252f01868ec3357dac3edf4d4ee4a5dbd3d",
+      "skillPath": "skills/image-generation/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "layout-composition": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "34b283d6482e22cda34981f55ef9ccf993e0e216bf040cedc5aa65ef85cb934e",
+      "skillPath": "skills/layout-composition/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "poster-design": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "f7614de00cf3b93e034a8d0f0e86d689eb9e7e1d4470adc1d8d6060b4b98f22a",
+      "skillPath": "skills/poster-design/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "product-mockup": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "21983cbb38796f63b3bf5407409797d72532e496aa8878bbb8a4c47a2a568d77",
+      "skillPath": "skills/product-mockup/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "social-media-graphic": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "600f75ef3403a45f8ded9521be55bdb8d5761409da866a61566192bbe71afacf",
+      "skillPath": "skills/social-media-graphic/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    },
+    "typography": {
+      "commit": "a2196abf00ec9a2ef149b745fb74025ddd64fc6e",
+      "computedHash": "0581e6c4bd8960fed94ac4cbad5091c893cd9ee457bfcf98ac11566a363ccbaa",
+      "skillPath": "skills/typography/SKILL.md",
+      "source": "ArnavPuri/designskills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
