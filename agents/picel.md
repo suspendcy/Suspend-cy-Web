@@ -119,3 +119,7 @@ Studio, lalu Tim, lalu kartu PICEL:
 - Brief & skill, Evaluasi desain, Antrian desain
 
 Data di database artefak: agentchats/picel_umum, post.design di agentchats/cyter_plan_YYYY-MM.
+
+## Skill dari GitHub (14 Des 2026)
+
+15 skill profesional terpasang di [`picel/.claude/skills/`](picel/.claude/skills/), daftar, sumber, lisensi, dependensi, dan hasil uji ada di [`picel/README.md`](picel/README.md). Skill ini dipakai saat PICEL dijalankan lewat Claude Code (thread/GitHub Issue). Studio tetap memakai 21 skill bawaan di atas.
