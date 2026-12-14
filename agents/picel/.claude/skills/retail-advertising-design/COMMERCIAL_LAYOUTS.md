@@ -29,6 +29,10 @@ satu jalur (Z atau diagonal) dan iklan "terbaca dalam 3 detik".
 cetak A3/A4 300 dpi (render.mjs --scale atau --pdf). Teks yang berdempetan dengan objek
 miring harus dicek di render, bukan di kepala (kegagalan kupon vs daftar manfaat member v2).
 
+**Foto dengan papan/spanduk asli.** Jangan menaruh headline di atas tulisan yang sudah ada
+di foto (spanduk, papan toko): dua pesan bertabrakan. Pindahkan teks ke panel polos dan
+biarkan spanduk asli jadi bukti. Jangan pasang logo kedua bila logo sudah terlihat di foto.
+
 **Kesalahan umum.** Semua elemen sama besar; elemen saling tabrak; CTA tenggelam; jalur
 mata zig-zag acak; terlalu banyak sudut kemiringan.
 
@@ -63,7 +67,9 @@ tapi kecil, sehingga tidak ada yang hilang dan tidak ada yang berebut perhatian.
    Taruh label MENEMPEL pada produknya (menumpang tepi wadah/produk, ekor penunjuk ke
    produk), bukan jauh di pinggir kanvas (masukan SC 14 Des: "harga terlalu ke samping").
    Label tidak boleh menutup nama produk.
-4. Satu harga utama per produk; jangan menampilkan 3 angka berbeda untuk produk yang sama.
+4. Promo serba-harga (serba Rp5.000): harga cukup SATU kali sebagai hook; label harga di tiap
+   kartu produk berulang dan mengganggu.
+5. Satu harga utama per produk; jangan menampilkan 3 angka berbeda untuk produk yang sama.
 
 **Pertimbangan teknis.** Aturan iklan (EPI/UU PK): harga coret harus harga normal yang
 benar, periode dan S&K tidak boleh disembunyikan. Format: `Rp` + titik ribuan; tanggal

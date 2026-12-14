@@ -75,7 +75,7 @@ Konektor/API berbayar (pembuat gambar AI, stok foto berbayar) tetap HOLD sampai 
 - `QUALITY_CONTROL.md`: checklist lulus/gagal sebelum kirim.
 - `LEARNING_LOG.md`: apa yang sudah diuji, hasilnya, dan apa yang BELUM teruji.
 - `examples/`: 3 desain uji fiktif (HTML sumber + JPG), versi gagal, dan sumber aset.
-- `scripts/isolate.py`, `scripts/qc_sheet.py`.
+- `scripts/isolate.py`, `scripts/qc_sheet.py`, `scripts/composite.py` (tempel objek ke foto nyata dengan warna, bayangan & light wrap).
 
 ## Aturan kejujuran
 
