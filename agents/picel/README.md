@@ -2,7 +2,9 @@
 
 Dipasang 14 Des 2026 atas permintaan SC, memakai CLI resmi `npx skills add` (dijalankan di folder ini, target Claude Code). Isi SKILL.md dan script **tidak diubah** dari sumbernya; versi persis tercatat di `skills-lock.json` (commit + hash). Untuk memulihkan: `cd agents/picel && npx skills install`.
 
-Lokasi: `agents/picel/.claude/skills/<nama-skill>/`. Claude Code yang dijalankan dari `agents/picel/` memuat skill ini otomatis.
+Lokasi: `agents/picel/.claude/skills/<nama-skill>/`.
+
+Orkestrasi: [PICEL_SKILL_INDEX.md](PICEL_SKILL_INDEX.md) · [SKILL_ROUTING.md](SKILL_ROUTING.md) · [SKILL_INTEGRATION.md](SKILL_INTEGRATION.md) · [routing.json](routing.json) · router `tools/router.mjs` · uji `tests/routing.test.mjs`. Claude Code yang dijalankan dari `agents/picel/` memuat skill ini otomatis.
 
 ## Skill terpasang (15)
 
