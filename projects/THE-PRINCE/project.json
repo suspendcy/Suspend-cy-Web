@@ -1,0 +1,19 @@
+{
+  "projectId": "THE-PRINCE",
+  "name": "The Prince Jewellery",
+  "type": "client",
+  "category": "Perhiasan",
+  "status": "[ISI]",
+  "startDate": "[ISI]",
+  "service": "[ISI]",
+  "portal": true,
+  "agents": [
+    "cya",
+    "cyter",
+    "picel",
+    "moci"
+  ],
+  "repos": [],
+  "related": [],
+  "note": "Hanya metadata. Isi knowledge base, tugas, deliverable ada di database Studio."
+}

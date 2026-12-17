@@ -1,0 +1,19 @@
+{
+  "projectId": "SUSPENDCY-MARKETING-KIT",
+  "name": "Suspendcy Marketing Kit",
+  "type": "internal",
+  "category": "Internal agensi",
+  "status": "[ISI]",
+  "startDate": "[ISI]",
+  "service": "[ISI]",
+  "portal": false,
+  "agents": [
+    "cya",
+    "cyter",
+    "picel",
+    "moci"
+  ],
+  "repos": [],
+  "related": [],
+  "note": "Hanya metadata. Isi knowledge base, tugas, deliverable ada di database Studio."
+}

@@ -1,0 +1,19 @@
+{
+  "projectId": "FILSAFAT-UKWMS",
+  "name": "Fakultas Filsafat UKWMS",
+  "type": "client",
+  "category": "Pendidikan tinggi",
+  "status": "[ISI]",
+  "startDate": "[ISI]",
+  "service": "[ISI]",
+  "portal": true,
+  "agents": [
+    "cya",
+    "cyter",
+    "picel",
+    "moci"
+  ],
+  "repos": [],
+  "related": [],
+  "note": "Hanya metadata. Isi knowledge base, tugas, deliverable ada di database Studio."
+}

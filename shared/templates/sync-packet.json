@@ -1,0 +1,16 @@
+{
+  "eventId": "chat:<PROJECT-ID>:<tanggal>:<judul-singkat>",
+  "source": "claude_chat",
+  "projectId": "<PROJECT-ID>",
+  "type": "convo.import",
+  "at": "<ISO-8601>",
+  "payload": {
+    "title": "",
+    "summary": "",
+    "instructions": [],
+    "feedback": [],
+    "decisions_proposed": [],
+    "actions": [],
+    "raw": "<teks asli percakapan>"
+  }
+}

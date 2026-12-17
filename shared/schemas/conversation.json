@@ -1,0 +1,36 @@
+{
+  "$comment": "Bentuk dokumen di database Studio. Nilai = tipe.",
+  "fields": {
+    "id": "string",
+    "projectId": "string",
+    "source": "claude_chat|claude_code|github|studio|manual|other",
+    "title": "string",
+    "at": "datetime",
+    "topics": [
+      "string"
+    ],
+    "instructions": [
+      "string"
+    ],
+    "feedback": [
+      "string"
+    ],
+    "decisions": [
+      "string"
+    ],
+    "revisions": [
+      "string"
+    ],
+    "actions": [
+      "string"
+    ],
+    "related": [
+      "string"
+    ],
+    "attachments": [
+      "string"
+    ],
+    "summary": "string",
+    "rawParts": "int"
+  }
+}

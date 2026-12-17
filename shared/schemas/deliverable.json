@@ -1,0 +1,22 @@
+{
+  "$comment": "Bentuk dokumen di database Studio. Nilai = tipe.",
+  "fields": {
+    "id": "string",
+    "projectId": "string",
+    "taskId": "string",
+    "kind": "calendar|brief|copy|caption|design|video_project|video_final|strategy|report|guideline|presentation|asset|other",
+    "title": "string",
+    "versions": [
+      {
+        "v": "int",
+        "state": "draft|revision|approved|final",
+        "url": "string",
+        "by": "string",
+        "at": "datetime",
+        "note": "string",
+        "locked": "bool"
+      }
+    ],
+    "clientVisible": "bool"
+  }
+}

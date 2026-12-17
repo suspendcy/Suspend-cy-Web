@@ -1,0 +1,21 @@
+{
+  "projectId": "SKINVEST",
+  "name": "SKINVEST.ID",
+  "type": "client",
+  "category": "Skincare / kecantikan",
+  "status": "[ISI]",
+  "startDate": "[ISI]",
+  "service": "[ISI]",
+  "portal": true,
+  "agents": [
+    "cya",
+    "cyter",
+    "picel",
+    "moci"
+  ],
+  "repos": [],
+  "related": [
+    "DR-ADRIAN"
+  ],
+  "note": "Hanya metadata. Isi knowledge base, tugas, deliverable ada di database Studio."
+}
