@@ -7,7 +7,7 @@ Lima agen AI bekerja di dalam **Suspendcy Studio** (artefak claude.ai), di menu 
 | Cya | Head of Operations & Finance | [cya.md](cya.md) |
 | Cyter | Senior Copywriter & Content Strategist | [cyter.md](cyter.md) |
 | PICEL | Senior Graphic Designer & Visual Communication Specialist | [picel.md](picel.md) |
-| MOCI | Senior Video Editor & Video Creative Specialist | [moci.md](moci.md) |
+| MOCI | Video Creative Director, Video Editor & Video Production Specialist | [moci.md](moci.md) |
 | BUGSY | System Troubleshooter & Bug Specialist | [bugsy.md](bugsy.md) |
 
 ## Alur kerja
