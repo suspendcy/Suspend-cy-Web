@@ -34,6 +34,11 @@ Skrip mencetak peringatan bila sumber < 800 px.
 **Kesalahan umum.** Halo putih; tepi bergerigi; bagian produk ikut terhapus (tutup botol,
 gagang); bayangan asli ikut terpotong separuh; memperbesar potongan kecil sampai buram.
 
+**Pilih model sesuai objek (teruji 14 Des).** Orang: `--model u2net_human_seg` (rambut &
+bahu lebih bersih, tapi tas/benda bawaan ikut hilang). Benda umum: `isnet-general-use`.
+Objek berjaring/bertumpuk (keranjang plastik berisi barang, rak kawat) GAGAL di kedua model:
+pakai potongan foto persegi bersudut bulat sebagai kartu produk, jangan dipaksa cutout.
+
 **QC.** Zoom 200% di tepi: tanpa halo/garis latar lama. Cakupan objek masuk akal. Sumber
 tidak diperbesar lebih dari 1,3x ukuran aslinya.
 
@@ -77,6 +82,15 @@ semua produk menghadap sudut yang sama persis (kaku); lapisan depan terlalu peka
 
 **QC.** Setiap produk yang dijual punya nama terbaca. Tidak ada produk yang melayang
 tanpa bayangan. Urutan lapisan masuk akal saat dilihat 2 detik.
+
+**Teknik keluar bingkai / pop-out (teruji, uji kemampuan tes 4).** Foto ditaruh di jendela
+(`overflow:hidden`) dan cutout orang/objek dari foto YANG SAMA ditaruh di atasnya dengan
+transformasi identik, tanpa klip. Di dalam jendela keduanya berimpit; di luar jendela hanya
+cutout yang tampak, jadi kepala/tangan "keluar" dari bingkai. Tepi atas jendela harus memotong
+subjek (kepala di atas garis), beri drop-shadow lembut pada cutout.
+
+**Menempel objek ke foto nyata (teruji, tes 2):** `scripts/composite.py` (lihat docstring).
+Bandingkan selalu dengan `--raw`: tanpa bayangan kontak objek terlihat melayang.
 
 ---
 

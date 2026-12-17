@@ -71,7 +71,13 @@ lapisan belakang = warna gelap + `-webkit-text-stroke` tebal + `text-shadow` ber
 JANGAN menaruh `text-shadow` pada elemen yang memakai `background-clip:text`: bayangan
 akan menutup isi dan headline jadi gelap (kegagalan cart v1).
 
-**Pertimbangan teknis.** Arah extrusion harus sama dengan arah bayangan produk di desain
+**Pemisah extrusion dari latar (teruji uji kemampuan 14 Des).** Bila latar SEWARNA dengan
+extrusion (mis. headline krem dengan extrusion marun di atas latar marun), kedalaman 3D
+hilang. Tambahkan outline luar terang ("stiker") 30–44 px di belakang seluruh blok
+(salinan teks paling belakang + salinan di posisi ujung extrusion, keduanya stroke warna terang).
+
+**Pertimbangan teknis.** Angka besar (harga) gampang melebihi kanvas: ukur lebar setelah
+render, sisakan ≥ 56 px kiri-kanan termasuk outline & extrusion. Arah extrusion harus sama dengan arah bayangan produk di desain
 yang sama. Kedalaman 6–14 px untuk teks 150–200 px; lebih dalam terlihat murahan.
 Extrusion warna lebih gelap 35–50% dari isi, bukan hitam murni.
 

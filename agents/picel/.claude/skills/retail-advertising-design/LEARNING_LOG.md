@@ -37,7 +37,7 @@ Diambil hanya prinsipnya; semua uji memakai merek, produk, harga dan tanggal fik
 | 6 | Lighting & shadow integration | Teruji sebagian | Arah bayangan & mirror OK; jeruk di 02 masih punya sisi gelap yang tidak cocok; belum ada relighting sungguhan |
 | 7 | Background manipulation | Teruji | Radial, sinar, bokeh, diagonal, podium |
 | 8 | Commercial advertising composition | Teruji | Pola A, B, C |
-| 9 | Visual hook development | Teruji sebagian | Kata promo, kelimpahan, diagonal teruji; interaksi manusia–objek BELUM |
+| 9 | Visual hook development | Teruji sebagian | Kata promo, kelimpahan, diagonal, pop-out orang teruji; tangan memegang produk baru BELUM |
 | 10 | Promotional information hierarchy | Teruji | 7 tingkat di contoh 01–02 |
 
 ### Belum teruji / batasan jujur
@@ -79,6 +79,31 @@ Uji perbaikan foto bersisi gelap (angkat bayangan per kolom + samakan rona HSV) 
 hasil kusam/kehijauan. Status teknik 6 tetap "teruji sebagian"; aturan: tolak sumber seperti itu.
 
 Status SC atas revisi ini: menunggu tinjauan.
+
+## 14 Des 2026: uji kemampuan praktik (4 tes, brand Semua Ada Toserba)
+
+Aset asli klien dari arsip SC: maskot NING ADA, wordmark font SemuaAda, motif, foto TOLING &
+toko. Warna hanya #710014 + #F7F1ED beserta turunan gelap/terangnya (extrusion & gradasi).
+Font Libre Franklin + Poppins (fontsource, OFL). Hasil & versi gagal: project files
+`agen-suspendcy/picel-uji-kemampuan/` (aset klien TIDAK disimpan di repo).
+
+| Tes | v1 gagal karena | Teknik yang kurang | Perbaikan |
+|---|---|---|---|
+| 1 Tipografi 3D "SERBA Rp5.000" | Angka keluar kanvas; extrusion marun hilang di latar marun | Cek lebar setelah render; outline luar terang pemisah | Ukuran 360→290, outline stiker krem 44 px |
+| 2 Compositing NING ADA di bak TOLING | Headline menimpa spanduk asli "SERBA 5000"; logo dobel | Aturan teks vs tulisan dalam foto | Foto di atas, teks di panel marun; logo foto saja |
+| 3 Layout promo TOLING | Harga Rp5.000 di tiap kartu berulang; isolasi keranjang gagal | Fallback kartu foto; aturan promo serba-harga | Harga cukup di hook; kartu foto bersudut bulat |
+| 4 Adaptasi 3 referensi | Kepala pembeli tidak keluar bingkai; headline terpotong kiri | Pop-out dengan transform identik; overflow SVG | Jendela foto diturunkan, cutout u2net_human_seg di atasnya |
+
+Skor akhir (1–5): brand / tipografi / komposisi / hook / compositing / keterbacaan / orisinalitas / teknis
+- Tes 1: 5 / 5 / 4 / 4 / – / 5 / 4 / 5
+- Tes 2: 4 / 3 / 4 / 4 / 3,5 / 5 / 4 / 4
+- Tes 3: 5 / 4 / 4 / 4 / 2 / 4 / 4 / 4
+- Tes 4: 5 / 4 / 3,5 / 4,5 / 4 / 4 / 4 / 4
+
+Status berubah: interaksi manusia–objek (prinsip ref 2) Belum teruji → **Teruji sebagian**
+(pop-out orang asli dari foto toko; komposit tangan baru memegang produk masih belum).
+Teknik 5 compositing ke foto nyata: Teruji sebagian (objek CG di foto siang mendung; belum
+di cahaya keras matahari langsung). Isolasi objek berjaring: GAGAL (dicatat sebagai batasan).
 
 ## Format entri berikutnya
 ```

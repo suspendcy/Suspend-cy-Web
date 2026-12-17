@@ -48,7 +48,8 @@ PASS/FIX/BLOCK PICEL.
 ### Teknis ekspor
 - Ukuran pasti (1080×1350 / 1080×1080 / 1080×1920 / cetak 300 dpi).
 - render.mjs tanpa peringatan overflow.
-- Margin aman ≥ 56 px; zona UI story kosong.
+- Margin aman ≥ 56 px; zona UI story kosong. Angka harga besar + outline + extrusion tidak keluar kanvas.
+- Teks tidak menimpa tulisan yang sudah ada di foto (spanduk/papan); logo tidak dobel.
 - Tidak ada tabrakan elemen (cek render, bukan perkiraan).
 - Atribut SVG inline yang diakhiri `/>` ditulis dengan tanda kutip (`fill="none"/>`); tanpa kutip, elemen berikutnya hilang diam-diam.
 - Arah miring tipografi bervariasi dalam satu seri (tidak semua naik ke kanan).
