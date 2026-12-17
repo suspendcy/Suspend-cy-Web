@@ -1,0 +1,35 @@
+{
+  "$comment": "Bentuk dokumen di database Studio. Nilai = tipe.",
+  "fields": {
+    "id": "string",
+    "projectId": "string",
+    "title": "string",
+    "description": "string",
+    "category": "string",
+    "priority": "low|normal|high|urgent",
+    "assignee": "ag:<agen>|<id manusia>",
+    "due": "date",
+    "status": "backlog|todo|in_progress|review|revision|approved|completed|archived",
+    "dependsOn": [
+      "string"
+    ],
+    "conversation": "string",
+    "references": [
+      "string"
+    ],
+    "attachments": [
+      "string"
+    ],
+    "deliverables": [
+      "string"
+    ],
+    "history": [
+      {
+        "at": "datetime",
+        "by": "string",
+        "status": "string",
+        "note": "string"
+      }
+    ]
+  }
+}

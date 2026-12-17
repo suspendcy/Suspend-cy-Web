@@ -1,0 +1,13 @@
+{
+  "$comment": "Bentuk dokumen di database Studio. Nilai = tipe.",
+  "fields": {
+    "id": "string",
+    "projectId": "string",
+    "decision": "string",
+    "reason": "string",
+    "at": "date",
+    "source": "string",
+    "by": "string",
+    "impact": "string"
+  }
+}

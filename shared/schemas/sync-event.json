@@ -1,0 +1,15 @@
+{
+  "$comment": "Bentuk dokumen di database Studio. Nilai = tipe.",
+  "fields": {
+    "eventId": "string",
+    "source": "string",
+    "destination": "string",
+    "projectId": "string",
+    "type": "string",
+    "at": "datetime",
+    "status": "pending|synced|failed|needs_review",
+    "error": "string|null",
+    "tries": "int",
+    "payload": "object"
+  }
+}

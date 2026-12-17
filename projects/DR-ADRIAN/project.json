@@ -1,0 +1,21 @@
+{
+  "projectId": "DR-ADRIAN",
+  "name": "Dr. Adrian (SKINVEST) — Personal Branding",
+  "type": "client",
+  "category": "Personal branding dokter",
+  "status": "[ISI]",
+  "startDate": "[ISI]",
+  "service": "[ISI]",
+  "portal": true,
+  "agents": [
+    "cya",
+    "cyter",
+    "picel",
+    "moci"
+  ],
+  "repos": [],
+  "related": [
+    "SKINVEST"
+  ],
+  "note": "Hanya metadata. Isi knowledge base, tugas, deliverable ada di database Studio."
+}
