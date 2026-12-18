@@ -1,0 +1,38 @@
+[
+  {
+    "eventId": "cc:SENSA:2026-12-18T01:23:01Z:kitab-prompt-sensa",
+    "source": "claude_code",
+    "destination": "pc_deliverables",
+    "projectId": "SENSA",
+    "type": "deliverable.add",
+    "at": "2026-12-18T01:45:00Z",
+    "status": "pending",
+    "error": null,
+    "payload": {
+      "title": "Kitab Prompt SENSA",
+      "url": "https://claude.ai/artifact/7PimhDeKwoQrWpaCGge8dQ",
+      "summary": "Satu dokumen 7 tab yang menyatukan semua kerangka prompt SENSA per fungsi: panduan & pegangan brand, konsep dekor tema A-D, color mode, sinematik sorot cahaya, nilai Lightroom, layout lookbook, daftar yang perlu diisi.",
+      "replaces": [
+        "https://claude.ai/artifact/XLoVBS6FJVHXqHTZcbUiM7",
+        "https://claude.ai/artifact/XCtugcBpfGPQJV296CfZKW",
+        "https://claude.ai/artifact/BG9L77sPEMatmLM5zCtDf3",
+        "https://claude.ai/artifact/R7RxjH7SyuLrJEvKwHQFYB"
+      ],
+      "status": "Draft, menunggu review Owner"
+    }
+  },
+  {
+    "eventId": "cc:SENSA:2026-12-18T01:23:01Z:instruksi-kitab",
+    "source": "claude_code",
+    "destination": "pc_activity",
+    "projectId": "SENSA",
+    "type": "activity.add",
+    "at": "2026-12-18T01:45:00Z",
+    "status": "pending",
+    "error": null,
+    "payload": {
+      "instruction": "Owner: satukan seluruh kerangka prompt jadi 1 kitab/book khusus SENSA, dipecah per fungsi, supaya tidak terlalu banyak artefak.",
+      "result": "Kitab Prompt SENSA dibuat; dokumen lama tetap ada sebagai arsip."
+    }
+  }
+]
