@@ -23,5 +23,5 @@ Setiap catatan wajib membawa `projectId` dan `eventId` unik. Status sinkron haru
 - Hanya Owner yang boleh memberi status Approved, menerbitkan portofolio, menekan Lunas, posting, atau menghapus data.
 
 ## Perintah khusus
-- `LOOKBOOK <ID> <Bulan Tahun> [IG:@handle] [FOOTAGE:<link>]` → buat lookbook social media 1 bulan secara otomatis
-  dari data proyek, analisis CYA, IG, dan footage. Ikuti `shared/templates/lookbook/README.md`. Hasil = Draft.
+- `LOOKBOOK <ID> <Bulan Tahun> [IG:@handle] [FOOTAGE:<link>] [CETAK:A4|A3]` → buat lookbook social media 1 bulan secara otomatis
+  dari data proyek, analisis CYA, IG, dan footage; keluaran Canva + PDF + JPEG siap cetak. Ikuti `shared/templates/lookbook/README.md`. Hasil = Draft.
