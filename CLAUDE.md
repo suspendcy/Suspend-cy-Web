@@ -21,3 +21,7 @@ Setiap catatan wajib membawa `projectId` dan `eventId` unik. Status sinkron haru
 - Perubahan Studio selalu ditunjukkan ke Owner (SC) dulu sebelum dipasang.
 - Tidak mengarang data klien: yang belum diketahui ditulis `[ISI ...]`.
 - Hanya Owner yang boleh memberi status Approved, menerbitkan portofolio, menekan Lunas, posting, atau menghapus data.
+
+## Perintah khusus
+- `LOOKBOOK <ID> <Bulan Tahun> [IG:@handle] [FOOTAGE:<link>]` → buat lookbook social media 1 bulan secara otomatis
+  dari data proyek, analisis CYA, IG, dan footage. Ikuti `shared/templates/lookbook/README.md`. Hasil = Draft.
